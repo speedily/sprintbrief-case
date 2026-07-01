@@ -1,0 +1,12 @@
+{
+  "name": "sprintbrief-case",
+  "version": "1.0.0",
+  "description": "UiPath Maestro Case — GitHub sprint data → leadership update with human approval",
+  "type": "module",
+  "scripts": {
+    "collect": "node scripts/github-collect.mjs",
+    "draft": "node scripts/draft-update.mjs",
+    "demo": "node scripts/draft-update.mjs demo/github-sprint-sample.json"
+  },
+  "license": "MIT"
+}

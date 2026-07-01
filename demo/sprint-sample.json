@@ -1,0 +1,46 @@
+{
+  "projectPath": "sprintstory/sprintstory",
+  "sprintLabel": "Sprint 24",
+  "startDate": "2026-06-10",
+  "endDate": "2026-06-24",
+  "mergedMrs": [
+    {
+      "iid": 1,
+      "title": "docs: add live demo line to README",
+      "url": "https://gitlab.com/sprintstory/sprintstory/-/merge_requests/1",
+      "mergedAt": "2026-06-24T09:55:11Z",
+      "labels": []
+    },
+    {
+      "iid": 2,
+      "title": "docs: add Orbit indexing wait tip to steps guide",
+      "url": "https://gitlab.com/sprintstory/sprintstory/-/merge_requests/2",
+      "mergedAt": "2026-06-24T09:54:01Z",
+      "labels": []
+    }
+  ],
+  "closedIssues": [
+    {
+      "iid": 2,
+      "title": "Fix date range in story API",
+      "url": "https://gitlab.com/sprintstory/sprintstory/-/work_items/2",
+      "closedAt": "2026-06-24T09:08:11Z",
+      "labels": ["bug"]
+    },
+    {
+      "iid": 3,
+      "title": "Document Orbit setup steps",
+      "url": "https://gitlab.com/sprintstory/sprintstory/-/work_items/3",
+      "closedAt": "2026-06-24T09:07:19Z",
+      "labels": ["documentation"]
+    }
+  ],
+  "openIssues": [
+    {
+      "iid": 1,
+      "title": "Add sprint export to README",
+      "url": "https://gitlab.com/sprintstory/sprintstory/-/work_items/1",
+      "labels": ["feature"]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "projectPath": "speedily/sprintbrief-case",
+  "sprintLabel": "Sprint 24",
+  "startDate": "2026-06-10",
+  "endDate": "2026-06-24",
+  "mergedPrs": [
+    {
+      "number": 1,
+      "title": "feat: add GitHub sprint collector script",
+      "url": "https://github.com/speedily/sprintbrief-case/pull/1",
+      "mergedAt": "2026-06-24T09:55:11Z",
+      "labels": ["enhancement"]
+    },
+    {
+      "number": 2,
+      "title": "docs: add 1-hour UiPath fast path guide",
+      "url": "https://github.com/speedily/sprintbrief-case/pull/2",
+      "mergedAt": "2026-06-24T09:54:01Z",
+      "labels": ["documentation"]
+    }
+  ],
+  "closedIssues": [
+    {
+      "number": 2,
+      "title": "Wire Action Center approval step in Maestro Case",
+      "url": "https://github.com/speedily/sprintbrief-case/issues/2",
+      "closedAt": "2026-06-24T09:08:11Z",
+      "labels": ["bug"]
+    }
+  ],
+  "openIssues": [
+    {
+      "number": 3,
+      "title": "Add scheduled sprint trigger in Orchestrator",
+      "url": "https://github.com/speedily/sprintbrief-case/issues/3",
+      "labels": ["feature"]
+    }
+  ]
+}
